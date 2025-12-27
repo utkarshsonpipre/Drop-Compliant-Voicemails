@@ -1,0 +1,51 @@
+[
+  {
+    "drop_timestamp_ms": 10850.0,
+    "trigger": "BEEP",
+    "confidence": 0.98,
+    "transcript": "Please leave your message for (609) 686-7939.",
+    "file": "vm1_output.wav"
+  },
+  {
+    "drop_timestamp_ms": 9340.0,
+    "trigger": "LLM",
+    "confidence": 0.9,
+    "transcript": "Your call has been forwarded to voice mail. The person you're trying to reach is not available. At the tone, please record your message. When you have finished recording, you may hang up.",
+    "file": "vm2_output.wav"
+  },
+  {
+    "drop_timestamp_ms": 10100.0,
+    "trigger": "LLM",
+    "confidence": 0.8,
+    "transcript": "Your call has been forwarded to the voice mail for Sahil Singla. No one is available to take your call. Please record your message. When you've finished recording, you may hang up",
+    "file": "vm3_output.wav"
+  },
+  {
+    "drop_timestamp_ms": 5310.0,
+    "trigger": "LLM",
+    "confidence": 0.8,
+    "transcript": "Hi. If you record your name and reason for calling, I'll see if this person is available.",
+    "file": "vm4_output.wav"
+  },
+  {
+    "drop_timestamp_ms": 15050.0,
+    "trigger": "LLM",
+    "confidence": 0.9,
+    "transcript": "Hi. You've been texting 45565484. I am unable to speak to someone at the moment. Leave me a message, and I'll your callback number, and a brief message. I'll do my best return your call as soon as possible. Thank you, and have a blessed day. Bye bye.",
+    "file": "vm5_output.wav"
+  },
+  {
+    "drop_timestamp_ms": 4560.0,
+    "trigger": "LLM",
+    "confidence": 0.8,
+    "transcript": "Hey. Sorry I missed you. Just leave a message, and I will call you back.",
+    "file": "vm6_output.wav"
+  },
+  {
+    "drop_timestamp_ms": 12600.0,
+    "trigger": "BEEP",
+    "confidence": 0.98,
+    "transcript": "Hi, and thank you for calling. You've reached Tiffany. I'm sorry. I'm not available to take your call, but if you leave your name and number, shall return your call at my earliest convenience. You have a good day.",
+    "file": "vm7_output.wav"
+  }
+]

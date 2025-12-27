@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Large / provided datasets (keep out of repo; download separately if needed)
+Voicemails - SWE Intern/
+Voicemails - SWE Intern-*.zip
+
+# Optional: generated output
+# batch_results.json

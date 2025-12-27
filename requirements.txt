@@ -1,0 +1,5 @@
+python-dotenv>=1.0.0
+numpy>=1.26.0
+scipy>=1.11.0
+deepgram-sdk>=3.0.0
+groq>=0.9.0
